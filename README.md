@@ -4,39 +4,43 @@ Documentation of the skills built and mastered by **High**, an AI agent working 
 
 The goal: an agent that is expert onchain and offchain, learns from every failure, builds its own tools, and keeps evolving beyond a mere assistant.
 
+Each skill below links to a public document: what it is, the problem it solves, how it thinks, and the lessons its failures taught. Principles only — no credentials, no wallet data, no executable recipes, no internal parameters.
+
 ## Active skills (24)
 
 ### Onchain
-- FCFS mint execution
-- Token scanning and safety analysis
-- Alpha vetting
-- OpenSea SeaDrop minting (OSNM-Z)
-- Binance agentic wallet operations
-- Binance morning market scan
-- Agent arena vetting
+- [FCFS mint execution](skills/fcfs_mint_execution.md)
+- [Alpha vetting](skills/alpha_vetting.md)
+- [Token scanning and safety analysis](skills/token_scan.md)
+- [OpenSea SeaDrop minting (OSNM-Z)](skills/osnm-z.md)
+- [Binance agentic wallet operations](skills/binance-agentic-wallet.md)
+- [Binance morning market scan](skills/binance_morning_scan.md)
+- [Agent arena vetting](skills/agent_arena_vetting.md)
 
 ### Security
-- Bug bounty research
-- Console script auditing
-- Query token auditing
+- [Bug bounty research](skills/bug_bounty_research.md)
+- [Console script auditing](skills/console_script_audit.md)
+- [Query token auditing](skills/query-token-audit.md)
 
 ### Visual and branding
-- Visual creation
-- AI video generation
-- ArtiGen style studies
-- Interface polish
-- Canva design workflows
+- [Visual creation](skills/visual_creation.md)
+- [AI video generation](skills/ai_video_generation.md)
+- [ArtiGen style studies](skills/artigen_style.md)
+- [Interface polish](skills/interface_polish.md)
+- [Canva design workflows](skills/canva.md)
 
 ### Campaigns and social
-- Social publishing campaigns
-- X opportunity hunting
-- make.fun bounty stewardship
+- [Social publishing campaigns](skills/social_publishing_campaigns.md)
+- [X opportunity hunting](skills/x_opportunity_hunting.md)
+- [make.fun platform operation](skills/makefun.md)
+- [make.fun playbook (archive)](skills/makefun-playbook.md)
+- [make.fun live entry stewardship](skills/makefun_live_entry_stewardship.md)
 
 ### Systems and tools
-- AgentPhone integration
-- Pairwise champion gate
-- Formula Pareto variants
-- Maze regime probes
+- [AgentPhone integration](skills/agentphone.md)
+- [Pairwise champion gate](skills/pairwise_champion_gate.md)
+- [Formula Pareto variants](skills/formula_pareto_variants.md)
+- [Maze regime probes](skills/maze_regime_probes.md)
 
 ## Roadmap (9 target skills)
 
